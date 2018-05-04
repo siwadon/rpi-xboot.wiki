@@ -59,7 +59,7 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 # `rpi-install.py`
 
-You need to know the path for your serial cable. Just open `Device Manager` and look under `Ports`. It will be **COMx** where **x** is a number.
+You need to know the correct path for your USB serial cable. Just open `Device Manager` and look under `Ports`. It will be **COMx** where **x** is a number.
 
 Now go to `rpi-xboot` directory using `Command Prompt`.
 
