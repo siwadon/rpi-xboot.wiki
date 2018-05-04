@@ -1,0 +1,56 @@
+# Prerequisites
+
+## Python 3
+
+1. Download the latest version of Python from [Python.org](https://www.python.org/downloads/windows).
+
+2. Run the installer, and check `Add Python 3.6 to PATH` before you proceed.
+
+
+## USB TTL Serial Cable Driver
+
+Download `Standard Driver` from [Prolific](http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=225&pcid=41), and install it.
+
+
+## GNU Toolchain for ARM Embedded Processors
+
+1. Download the toolchain from [Arm](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) (the first link should be fine).
+
+2. Run the installer
+
+3. Check `Add path to environment variable` on the last screen.
+
+
+## GNU Make
+
+1. Download and install from [http://gnuwin32.sourceforge.net](http://gnuwin32.sourceforge.net/packages/make.htm)
+
+2. Add `make` to your `Path`
+ - Open `Control Panel` > `System` > `Advanced system settings` > `Environment Variables` (Or Search for `Environment variables`)
+ - Click on `Path`, then click `Edit...`
+ - Browse for GnuWin32 folder. It should be `C:\Program Files (x86)\GnuWin32\bin`.
+ - Click `OK`
+
+
+## PuTTY
+
+[https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+
+# Verifying
+
+1. Restart your computer one time after finished installing tools.
+
+2. Open `Command Prompt`
+
+3. Type `python --version`. You should see `Python 3.6.x`. Then run `pip install pyserial xmodem`
+
+4. Type `arm-none-eabi-gcc --version`. You should see
+```
+arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 7-2017-q4-major) 7.2.1 20170904 (release) [ARM/embedded-7-branch revision 255204]
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
+
+5. Type `make --version`. You should see `GNU Make 3.81 ...`.
