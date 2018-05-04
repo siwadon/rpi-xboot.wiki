@@ -65,7 +65,10 @@ Now go to `rpi-xboot` directory using `Command Prompt`.
 
 1. Run `make` to build `bootloader.img` and `uart.img`.
 
-2. Run `python rpi-install.py \\.\COMx uart.img && PuTTY.exe -serial COMx -sercfg 115200,8,n,1,N`
+2. Run 
+```
+python rpi-install.py \\.\COMx uart.img && PuTTY.exe -serial COMx -sercfg 115200,8,n,1,N
+```
 
 > Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\\.\\COMx`
 
