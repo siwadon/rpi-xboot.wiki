@@ -67,6 +67,6 @@ Now go to `rpi-xboot` directory using `Command Prompt`.
 
 2. Run `python rpi-install.py \\.\COMx uart.img && PuTTY.exe -serial COMx -sercfg 115200,8,n,1,N`
 
-> Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\.\\COMx`
+> Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\\.\\COMx`
 
 If this command doesn't work, you can run `python rpi-install.py \\.\COMx uart.img`. After that, just open PuTTY and follow the instructions [here](https://elinux.org/RPi_Serial_Connection#Windows_terminal_set-up).
