@@ -79,7 +79,7 @@ If this command doesn't work, you can run `python rpi-install.py \\\\.\\COMx uar
 You need an extra step to modify the [Makefile](https://github.com/zhiyihuang/xv6_rpi2_port/blob/master/Makefile) to be compatible with Windows.
 
 Modify `$(BUILD):` section at line [112](https://github.com/zhiyihuang/xv6_rpi2_port/blob/master/Makefile#L112):
-```bash
+```make
 // before
 	mkdir $@
 
