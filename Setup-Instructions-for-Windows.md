@@ -61,6 +61,10 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 You need to know the path for your serial cable. Just open `Device Manager` and look under `Ports`. It will be **COMx** where **x** is a number.
 
-Now go to `rpi-xboot` directory using `Command Prompt`, and run `python rpi-install.py \\.\COMx`
+Now go to `rpi-xboot` directory using `Command Prompt`.
+
+1. Run `make` to build `bootloader.img` and `uart.img`.
+
+2. Run `python rpi-install.py \\.\COMx uart.img && PuTTY.exe -serial COMx -sercfg 115200,8,n,1,N`
 
 > Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\.\\COMx`
