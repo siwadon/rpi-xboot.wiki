@@ -55,7 +55,7 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 5. Type `make --version`. You should see `GNU Make 3.81 ...`.
 
-6. You should be able to compile kernel and run `rpi-install.py` by now.
+6. You should be able to compile kernel and send it to your RPi using `rpi-install.py` by now.
 
 # `rpi-install.py`
 
