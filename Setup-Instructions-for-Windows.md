@@ -16,7 +16,7 @@ Download `Standard Driver` from [Prolific](http://www.prolific.com.tw/US/ShowPro
 
 1. Download the toolchain from [Arm](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) (the first link should be fine).
 
-2. Run the installer
+2. Run the installerใ
 
 3. Check `Add path to environment variable` on the last screen.
 
