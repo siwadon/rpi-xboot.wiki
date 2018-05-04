@@ -57,19 +57,34 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 6. You should be able to compile kernel and send it to your RPi using `rpi-install.py` by now.
 
-# `rpi-install.py`
+# `rpi-xboot` and `rpi-install.py`
 
 You need to know the correct path for your USB serial cable. Just open `Device Manager` and look under `Ports`. It will be **COMx** where **x** is a number.
 
-Now go to `rpi-xboot` directory using `Command Prompt`.
+Now go to `rpi-xboot` directory using [`Git Bash`](https://gitforwindows.org/) or something similar due to `GNU Make` doesn't work well with `Command Prompt`.
 
 1. Run `make` to build `bootloader.img` and `uart.img`.
 
 2. Run 
 ```
-python rpi-install.py \\.\COMx uart.img && PuTTY.exe -serial COMx -sercfg 115200,8,n,1,N
+python rpi-install.py \\\\.\\COMx uart.img && putty -serial COMx -sercfg 115200,8,n,1,N
 ```
 
-> Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\\.\\COMx`
+> Note: If you are using `Command Prompt` instead of `Git Bash`, you need to remove extra backslashes, so it will be `\\.\COMx`
 
-If this command doesn't work, you can run `python rpi-install.py \\.\COMx uart.img`. After that, just open PuTTY and follow the instructions [here](https://elinux.org/RPi_Serial_Connection#Windows_terminal_set-up).
+If this command doesn't work, you can run `python rpi-install.py \\\\.\\COMx uart.img`. After that, just open PuTTY and follow the instructions [here](https://elinux.org/RPi_Serial_Connection#Windows_terminal_set-up).
+
+# xv6
+
+You need an extra step to modify the [Makefile](https://github.com/zhiyihuang/xv6_rpi2_port/blob/master/Makefile) to be compatible with Windows.
+
+Modify `$(BUILD):` section at line [112](https://github.com/zhiyihuang/xv6_rpi2_port/blob/master/Makefile#L112):
+```bash
+// before
+	mkdir $@
+
+// after
+	cmd /E:ON /C if not exist $@ mkdir $(subst /,\,$@)
+```
+
+After this, you can run `make loader` and get the `kernel7.img` to send to your RPi. 🎉
