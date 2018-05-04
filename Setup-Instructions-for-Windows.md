@@ -54,3 +54,13 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
 5. Type `make --version`. You should see `GNU Make 3.81 ...`.
+
+6. You should be able to compile kernel and run `rpi-install.py` by now.
+
+# `rpi-install.py`
+
+You need to know the path for your serial cable. Just open `Device Manager` and look under `Ports`. It will be **COMx** where **x** is a number.
+
+Now go to `rpi-xboot` directory using `Command Prompt`, and run `python rpi-install.py \\.\COMx`
+
+> Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\.\\COMx`
