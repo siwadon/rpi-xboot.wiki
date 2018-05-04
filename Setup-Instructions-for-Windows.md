@@ -1,18 +1,18 @@
 # Prerequisites
 
-## Python 3
+### Python 3
 
 1. Download the latest version of Python from [Python.org](https://www.python.org/downloads/windows).
 
 2. Run the installer, and check `Add Python 3.6 to PATH` before you proceed.
 
 
-## USB TTL Serial Cable Driver
+### USB TTL Serial Cable Driver
 
 Download `Standard Driver` from [Prolific](http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=225&pcid=41), and install it.
 
 
-## GNU Toolchain for ARM Embedded Processors
+### GNU Toolchain for ARM Embedded Processors
 
 1. Download the toolchain from [Arm](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) (the first link should be fine).
 
@@ -21,7 +21,7 @@ Download `Standard Driver` from [Prolific](http://www.prolific.com.tw/US/ShowPro
 3. Check `Add path to environment variable` on the last screen.
 
 
-## GNU Make
+### GNU Make
 
 1. Download and install from [http://gnuwin32.sourceforge.net](http://gnuwin32.sourceforge.net/packages/make.htm)
 
@@ -32,7 +32,7 @@ Download `Standard Driver` from [Prolific](http://www.prolific.com.tw/US/ShowPro
  - Click `OK`
 
 
-## PuTTY
+### PuTTY
 
 [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
@@ -68,3 +68,5 @@ Now go to `rpi-xboot` directory using `Command Prompt`.
 2. Run `python rpi-install.py \\.\COMx uart.img && PuTTY.exe -serial COMx -sercfg 115200,8,n,1,N`
 
 > Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\.\\COMx`
+
+If this chain of commands doesn't work, you can run `python rpi-install.py ...`. After that, just open PuTTY and follow the instructions [here](https://elinux.org/RPi_Serial_Connection#Windows_terminal_set-up).
