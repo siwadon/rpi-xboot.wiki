@@ -69,4 +69,4 @@ Now go to `rpi-xboot` directory using `Command Prompt`.
 
 > Note: If you are using `Git Bash` instead of `Command Prompt`, you need extra backslashes, so it will be `\\\.\\COMx`
 
-If this chain of commands doesn't work, you can run `python rpi-install.py ...`. After that, just open PuTTY and follow the instructions [here](https://elinux.org/RPi_Serial_Connection#Windows_terminal_set-up).
+If this command doesn't work, you can run `python rpi-install.py ...`. After that, just open PuTTY and follow the instructions [here](https://elinux.org/RPi_Serial_Connection#Windows_terminal_set-up).
