@@ -92,7 +92,7 @@ After this, you can run `make loader` and get the `kernel7.img` to send to your 
 # uprogs workaround
 
 1. Follow the instruction here https://yichaoou.github.io/tutorials/software/2016/06/28/git-bash-install-gcc
-, but install `msys-gcc (bin)`, instead of `mingw-developer-toolkit`.
+, and also install `msys-gcc (bin)`
 
 2. Add `C:\MinGW\bin` and `C:\MinGW\msys\1.0\bin` to Environment Variables
 
